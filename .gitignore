@@ -1,0 +1,21 @@
+
+# NetBeans private configuration
+**/nbproject/private/
+
+# Build output
+**/build/
+**/dist/
+
+# Compiled Java files
+*.class
+
+# IDE cache
+**/nbproject/cache/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Database credentials
+**/config/dbconfig.properties
+**/config/server.properties
